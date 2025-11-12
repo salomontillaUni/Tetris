@@ -1,4 +1,4 @@
-package com.universidad.tetris.controlador;
+package com.universidad.tetris;
 
 import javafx.animation.KeyFrame;
 import javafx.animation.Timeline;
